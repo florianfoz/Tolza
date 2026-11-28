@@ -27,7 +27,7 @@ game engines, simulation, embedded systems, runtimes, and deterministic backends
 
 Tolza deliberately avoids implicit behavior in favor of clarity, predictability, and compile-time guarantees.
 
-> For VSCode plugin, see [here](https://github.com/TheProgrammare/Tolza-VScode-Plugin)
+> For VSCode plugin, see [here](https://github.com/florianfoz/Tolza-VScode-Plugin)
 
 ## Why Tolza?
 
@@ -239,7 +239,7 @@ Or build yourself:
 
 1 - clone this repository
 ```bash
-git clone https://github.com/TheProgrammare/Tolza.git
+git clone https://github.com/florianfoz/Tolza.git
 ```
 
 2 - install dependencies
@@ -351,7 +351,7 @@ Copyright © 2026 Foz Florian - Tolza
 
 The Tolza source code is licensed under the Apache License 2.0.
 
-Source: https://github.com/TheProgrammare/Tolza
+Source: https://github.com/florianfoz/Tolza
 
 The **Tolza name, logo, wordmark and associated branding are separate from the source-code license and are reserved**.
 
