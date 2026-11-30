@@ -250,12 +250,12 @@ check [dependencies](/docs/CONTRIBUTING_CODE.md#install-dependencies)
 
 install toolchain: 
 ```bash
-cd REPO_LOCATION/tolza/toolchain && cmake --build --preset release && cmake --install build/release
+cd REPO_LOCATION/tolza/toolchain && cmake --preset release && cmake --build --preset release && cmake --install build/release
 ```
 
 install compiler:
 ```bash
-cd REPO_LOCATION/tolza/compiler && cmake --build --preset release && cmake --install build/release
+cd REPO_LOCATION/tolza/compiler && cmake --preset release && cmake --build --preset release && cmake --install build/release
 ```
 
 ---
