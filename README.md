@@ -10,7 +10,7 @@
 ![Compiler](https://img.shields.io/badge/Compiler-Work_in_progress-brightgreen)
 ![Compiler](https://img.shields.io/badge/VScode_Plugin-Done-darkgreen)</br>
 ![Version](https://img.shields.io/badge/Version-2026.2.0b-blue)
-![License](https://img.shields.io/badge/License-Apache_2.0-darkblue)
+![License](https://img.shields.io/badge/CCARRL_1.0-darkblue)
 ![Platform](https://img.shields.io/badge/Current_Platform-UNIX_/_Windows-darkblue)
 
 *Memory explicit, behavior predictable.*
@@ -266,11 +266,11 @@ cd REPO_LOCATION/tolza/compiler && cmake --preset release && cmake --build --pre
 
 The **Tolza source code** is licensed under the:
 
-**Apache License 2.0**
+**CCARRL-1.0**
 
 See the [`LICENSE`](LICENSE) file for the complete license text.
 
-The Apache License 2.0 permits, among other things:
+The CCARRL-1.0 permits, among other things:
 
 * use of the source code;
 * modification;
@@ -279,9 +279,9 @@ The Apache License 2.0 permits, among other things:
 * creation of derivative works;
 * commercial use.
 
-The Apache License 2.0 also provides an express patent license, subject to the terms and conditions of the license.
+The CCARRL-1.0 also provides an express patent license, subject to the terms and conditions of the license.
 
-You may use, modify and distribute Tolza, including for commercial purposes, provided that you comply with the Apache License 2.0.
+You may use, modify and distribute Tolza, including for commercial purposes, provided that you comply with the CCARRL-1.0.
 
 ## Third-Party Components
 
@@ -296,7 +296,7 @@ When redistributing Tolza, please ensure that the applicable licenses and notice
 
 The **Tolza** name, logo, wordmark and associated visual identity are separate from the license covering the source code.
 
-The Apache License 2.0 applies to the **source code**. It does **not** grant permission to use the Tolza trademarks or branding in a way that implies official endorsement, affiliation or sponsorship.
+The CCARRL-1.0 applies to the **source code**. It does **not** grant permission to use the Tolza trademarks or branding in a way that implies official endorsement, affiliation or sponsorship.
 
 ## Tolza Name
 
@@ -318,9 +318,9 @@ Such use must not imply that the project is officially maintained, endorsed or s
 
 The Tolza logos, wordmarks and other visual assets located in the [`logo/`](logo/) directory are **reserved brand assets**.
 
-They are not licensed under the Apache License 2.0 unless explicitly stated otherwise.
+They are not licensed under the CCARRL-1.0 unless explicitly stated otherwise.
 
-The Apache License 2.0 therefore does not grant permission to:
+The CCARRL-1.0 therefore does not grant permission to:
 
 * use the Tolza logo as the primary branding of a fork;
 * present a modified compiler or distribution as an official Tolza release;
@@ -331,7 +331,7 @@ Forks and derivative projects are welcome, but should use a **distinct name and 
 
 ## Forks
 
-The Apache License 2.0 permits forks and derivative works.
+The CCARRL-1.0 permits forks and derivative works.
 
 A fork may therefore:
 
@@ -349,7 +349,7 @@ Forks are encouraged to use their own project name, logo and visual identity.
 
 Copyright © 2026 Foz Florian - Tolza
 
-The Tolza source code is licensed under the Apache License 2.0.
+The Tolza source code is licensed under the CCARRL-1.0.
 
 Source: https://github.com/florianfoz/Tolza
 
@@ -362,6 +362,6 @@ Tolza is experimental software and is currently under active development.
 
 The language, compiler, toolchain, syntax, semantics, ABI and generated code may change without notice.
 
-Tolza is provided under the terms of the Apache License 2.0, without warranties or conditions of any kind, to the extent permitted by applicable law.
+Tolza is provided under the terms of the CCARRL-1.0, without warranties or conditions of any kind, to the extent permitted by applicable law.
 
 Users are responsible for evaluating the suitability, security and correctness of Tolza and software produced with it before using it in production or safety-critical environments.
