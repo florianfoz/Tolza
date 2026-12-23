@@ -142,4 +142,5 @@ Its provisions shall be interpreted in accordance with French law and applicable
 ---
 
 **Rights Holder:** Florian Foz
+
 **AI Commercial Licensing Contact:** florianfoz.git.licensing@gmail.com
